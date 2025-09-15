@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Leaflet styles will be imported in layout */
+body { background-color: #F3F4F6; }
